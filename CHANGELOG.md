@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.5](https://github.com/OscillateLabsLLC/skill-meal-plan/compare/v2.2.4...v2.2.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** lock filelock 4.x for Python 3.11+ (3.10 resolves 4.1.0) ([9c61ac0](https://github.com/OscillateLabsLLC/skill-meal-plan/commit/9c61ac02d15d5e271e30331674e7ee200fd63ce9))
+* **deps:** lock filelock 4.x for Python 3.11+ (Python 3.10 stays supported) ([a401d04](https://github.com/OscillateLabsLLC/skill-meal-plan/commit/a401d04a06ec9df95a13a82822519208eb97b04b))
+
 ## [2.2.4](https://github.com/OscillateLabsLLC/skill-meal-plan/compare/v2.2.3...v2.2.4) (2026-11-04)
 
 
